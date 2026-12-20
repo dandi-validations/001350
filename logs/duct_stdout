@@ -1,0 +1,174 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001350 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-process-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-process-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-process-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-process-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-nuclei-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-uaxon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0010_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0009_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0011_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0014_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0012_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0013_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0016_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-366A/micr/sub-366A_sample-0015_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-368A/micr/sub-368A_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-367A/micr/sub-367A_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-368A/micr/sub-368A_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-368A/micr/sub-368A_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-369B/micr/sub-369B_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-370/micr/sub-370_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-371/micr/sub-371_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-372/micr/sub-372_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-373C/micr/sub-373C_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_TEM.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-374/micr/sub-374_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0002_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0003_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0004_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0005_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0006_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0007_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-375/micr/sub-375_sample-0008_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-368A/micr/sub-368A_sample-0001_TEM.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001350/sub-368A/micr/sub-368A_sample-0003_TEM.png (file) [registered URL]
+action summary:
+  fromkey (ok: 134)
+Registered 134 of 134 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001350 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001350/001350/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001350/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)

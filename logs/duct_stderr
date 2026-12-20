@@ -1,0 +1,163 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:54:51,742 [    INFO] Validating 134 files
+2026-12-20 12:54:51,992 [ WARNING] No BIDS reference root provided.
+2026-12-20 12:54:51,993 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-20 12:54:52,053 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-20 12:54:52,054 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-20 12:54:53,264 [    INFO] [1/134] participants.tsv: 1 issue
+2026-12-20 12:54:53,320 [    INFO] [2/134] README.md: OK
+2026-12-20 12:54:53,383 [    INFO] [3/134] samples.tsv: OK
+2026-12-20 12:54:53,442 [    INFO] [4/134] participants.json: 1 issue
+2026-12-20 12:54:53,502 [    INFO] [5/134] dataset_description.json: 1415 issues
+2026-12-20 12:54:53,563 [    INFO] [6/134] samples.json: 1 issue
+2026-12-20 12:54:53,625 [    INFO] [7/134] sub-372/micr/sub-372_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:53,684 [    INFO] [8/134] sub-372/micr/sub-372_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:53,744 [    INFO] [9/134] sub-372/micr/sub-372_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:53,803 [    INFO] [10/134] sub-372/micr/sub-372_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:53,860 [    INFO] [11/134] sub-372/micr/sub-372_TEM.json: 2 issues
+2026-12-20 12:54:53,918 [    INFO] [12/134] sub-372/micr/sub-372_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:53,979 [    INFO] [13/134] sub-372/micr/sub-372_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:54,037 [    INFO] [14/134] sub-372/micr/sub-372_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:54,099 [    INFO] [15/134] sub-372/micr/sub-372_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:54,165 [    INFO] [16/134] sub-367A/micr/sub-367A_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:54,226 [    INFO] [17/134] sub-367A/micr/sub-367A_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:54,285 [    INFO] [18/134] sub-367A/micr/sub-367A_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:54,346 [    INFO] [19/134] sub-367A/micr/sub-367A_TEM.json: 2 issues
+2026-12-20 12:54:54,403 [    INFO] [20/134] sub-367A/micr/sub-367A_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:54,464 [    INFO] [21/134] sub-367A/micr/sub-367A_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:54,525 [    INFO] [22/134] sub-367A/micr/sub-367A_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:54,588 [    INFO] [23/134] sub-367A/micr/sub-367A_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:54,650 [    INFO] [24/134] sub-367A/micr/sub-367A_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:54,713 [    INFO] [25/134] derivatives/labels/dataset_description.json: OK
+2026-12-20 12:54:54,776 [    INFO] [26/134] sub-371/micr/sub-371_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:54,838 [    INFO] [27/134] sub-371/micr/sub-371_TEM.json: 2 issues
+2026-12-20 12:54:54,902 [    INFO] [28/134] sub-371/micr/sub-371_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:54,960 [    INFO] [29/134] sub-371/micr/sub-371_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:55,019 [    INFO] [30/134] sub-371/micr/sub-371_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:55,082 [    INFO] [31/134] sub-371/micr/sub-371_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:55,141 [    INFO] [32/134] sub-371/micr/sub-371_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:55,199 [    INFO] [33/134] sub-371/micr/sub-371_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:55,261 [    INFO] [34/134] sub-371/micr/sub-371_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:55,324 [    INFO] [35/134] sub-369B/micr/sub-369B_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:55,381 [    INFO] [36/134] sub-369B/micr/sub-369B_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:55,442 [    INFO] [37/134] sub-369B/micr/sub-369B_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:55,502 [    INFO] [38/134] sub-369B/micr/sub-369B_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:55,562 [    INFO] [39/134] sub-369B/micr/sub-369B_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:55,620 [    INFO] [40/134] sub-369B/micr/sub-369B_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:55,681 [    INFO] [41/134] sub-369B/micr/sub-369B_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:55,739 [    INFO] [42/134] sub-369B/micr/sub-369B_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:55,797 [    INFO] [43/134] sub-369B/micr/sub-369B_TEM.json: 2 issues
+2026-12-20 12:54:55,861 [    INFO] [44/134] sub-374/micr/sub-374_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:55,923 [    INFO] [45/134] sub-374/micr/sub-374_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:55,984 [    INFO] [46/134] sub-374/micr/sub-374_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:56,043 [    INFO] [47/134] sub-374/micr/sub-374_TEM.json: 2 issues
+2026-12-20 12:54:56,102 [    INFO] [48/134] sub-374/micr/sub-374_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:56,168 [    INFO] [49/134] sub-374/micr/sub-374_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:56,231 [    INFO] [50/134] sub-374/micr/sub-374_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:56,289 [    INFO] [51/134] sub-374/micr/sub-374_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:56,345 [    INFO] [52/134] sub-374/micr/sub-374_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:56,406 [    INFO] [53/134] sub-368A/micr/sub-368A_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:56,463 [    INFO] [54/134] sub-368A/micr/sub-368A_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:56,525 [    INFO] [55/134] sub-368A/micr/sub-368A_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:56,588 [    INFO] [56/134] sub-368A/micr/sub-368A_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:56,648 [    INFO] [57/134] sub-368A/micr/sub-368A_TEM.json: 2 issues
+2026-12-20 12:54:56,712 [    INFO] [58/134] sub-375/micr/sub-375_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:56,769 [    INFO] [59/134] sub-375/micr/sub-375_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:56,830 [    INFO] [60/134] sub-375/micr/sub-375_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:56,889 [    INFO] [61/134] sub-375/micr/sub-375_TEM.json: 2 issues
+2026-12-20 12:54:56,948 [    INFO] [62/134] sub-375/micr/sub-375_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:57,005 [    INFO] [63/134] sub-375/micr/sub-375_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:57,067 [    INFO] [64/134] sub-375/micr/sub-375_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:57,128 [    INFO] [65/134] sub-375/micr/sub-375_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:57,192 [    INFO] [66/134] sub-375/micr/sub-375_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:57,255 [    INFO] [67/134] sub-373C/micr/sub-373C_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:57,313 [    INFO] [68/134] sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM.png: 17 issues
+2026-12-20 12:54:57,373 [    INFO] [69/134] sub-373C/micr/sub-373C_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:57,429 [    INFO] [70/134] sub-373C/micr/sub-373C_TEM.json: 2 issues
+2026-12-20 12:54:57,493 [    INFO] [71/134] sub-373C/micr/sub-373C_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:57,553 [    INFO] [72/134] sub-373C/micr/sub-373C_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:57,611 [    INFO] [73/134] sub-373C/micr/sub-373C_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:57,672 [    INFO] [74/134] sub-373C/micr/sub-373C_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:57,735 [    INFO] [75/134] sub-373C/micr/sub-373C_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:57,795 [    INFO] [76/134] sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM.png: 17 issues
+2026-12-20 12:54:57,855 [    INFO] [77/134] sub-373C/micr/sub-373C_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:57,920 [    INFO] [78/134] sub-370/micr/sub-370_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:57,981 [    INFO] [79/134] sub-370/micr/sub-370_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:58,041 [    INFO] [80/134] sub-370/micr/sub-370_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:58,101 [    INFO] [81/134] sub-370/micr/sub-370_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:58,164 [    INFO] [82/134] sub-370/micr/sub-370_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:58,225 [    INFO] [83/134] sub-370/micr/sub-370_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:58,288 [    INFO] [84/134] sub-370/micr/sub-370_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:58,352 [    INFO] [85/134] sub-370/micr/sub-370_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:58,414 [    INFO] [86/134] sub-370/micr/sub-370_TEM.json: 2 issues
+2026-12-20 12:54:58,476 [    INFO] [87/134] sub-366A/micr/sub-366A_sample-0014_TEM.png: 16 issues
+2026-12-20 12:54:58,536 [    INFO] [88/134] sub-366A/micr/sub-366A_sample-0011_TEM.png: 16 issues
+2026-12-20 12:54:58,593 [    INFO] [89/134] sub-366A/micr/sub-366A_TEM.json: 2 issues
+2026-12-20 12:54:58,657 [    INFO] [90/134] sub-366A/micr/sub-366A_sample-0008_TEM.png: 16 issues
+2026-12-20 12:54:58,730 [    INFO] [91/134] sub-366A/micr/sub-366A_sample-0016_TEM.png: 16 issues
+2026-12-20 12:54:58,795 [    INFO] [92/134] sub-366A/micr/sub-366A_sample-0001_TEM.png: 16 issues
+2026-12-20 12:54:58,860 [    INFO] [93/134] sub-366A/micr/sub-366A_sample-0009_TEM.png: 16 issues
+2026-12-20 12:54:58,930 [    INFO] [94/134] sub-366A/micr/sub-366A_sample-0004_TEM.png: 16 issues
+2026-12-20 12:54:59,001 [    INFO] [95/134] sub-366A/micr/sub-366A_sample-0013_TEM.png: 16 issues
+2026-12-20 12:54:59,079 [    INFO] [96/134] sub-366A/micr/sub-366A_sample-0005_TEM.png: 16 issues
+2026-12-20 12:54:59,137 [    INFO] [97/134] sub-366A/micr/sub-366A_sample-0010_TEM.png: 16 issues
+2026-12-20 12:54:59,199 [    INFO] [98/134] sub-366A/micr/sub-366A_sample-0012_TEM.png: 16 issues
+2026-12-20 12:54:59,260 [    INFO] [99/134] sub-366A/micr/sub-366A_sample-0015_TEM.png: 16 issues
+2026-12-20 12:54:59,319 [    INFO] [100/134] sub-366A/micr/sub-366A_sample-0003_TEM.png: 16 issues
+2026-12-20 12:54:59,377 [    INFO] [101/134] sub-366A/micr/sub-366A_sample-0002_TEM.png: 16 issues
+2026-12-20 12:54:59,438 [    INFO] [102/134] sub-366A/micr/sub-366A_sample-0007_TEM.png: 16 issues
+2026-12-20 12:54:59,497 [    INFO] [103/134] sub-366A/micr/sub-366A_sample-0006_TEM.png: 16 issues
+2026-12-20 12:54:59,559 [    INFO] [104/134] derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:54:59,621 [    INFO] [105/134] derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:54:59,678 [    INFO] [106/134] derivatives/labels/sub-372/micr/sub-372_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:54:59,739 [    INFO] [107/134] derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:54:59,800 [    INFO] [108/134] derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:54:59,859 [    INFO] [109/134] derivatives/labels/sub-374/micr/sub-374_sample-0004_TEM_seg-process-manual.png: OK
+2026-12-20 12:54:59,921 [    INFO] [110/134] derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:54:59,979 [    INFO] [111/134] derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,038 [    INFO] [112/134] derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,099 [    INFO] [113/134] derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,158 [    INFO] [114/134] derivatives/labels/sub-375/micr/sub-375_sample-0001_TEM_seg-process-manual.png: OK
+2026-12-20 12:55:00,216 [    INFO] [115/134] derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:55:00,278 [    INFO] [116/134] derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,338 [    INFO] [117/134] derivatives/labels/sub-375/micr/sub-375_sample-0007_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:55:00,397 [    INFO] [118/134] derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,457 [    INFO] [119/134] derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,518 [    INFO] [120/134] derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:55:00,580 [    INFO] [121/134] derivatives/labels/sub-375/micr/sub-375_sample-0005_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,640 [    INFO] [122/134] derivatives/labels/sub-375/micr/sub-375_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,703 [    INFO] [123/134] derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,764 [    INFO] [124/134] derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-01_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,821 [    INFO] [125/134] derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:00,881 [    INFO] [126/134] derivatives/labels/sub-373C/micr/sub-373C_sample-0001_acq-roi_chunk-02_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:00,943 [    INFO] [127/134] derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:55:01,005 [    INFO] [128/134] derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-process-manual.png: OK
+2026-12-20 12:55:01,061 [    INFO] [129/134] derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:01,122 [    INFO] [130/134] derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-uaxon-manual.png: OK
+2026-12-20 12:55:01,185 [    INFO] [131/134] derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-process-manual.png: OK
+2026-12-20 12:55:01,243 [    INFO] [132/134] derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-nuclei-manual.png: OK
+2026-12-20 12:55:01,303 [    INFO] [133/134] derivatives/labels/sub-370/micr/sub-370_sample-0007_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:01,363 [    INFO] [134/134] derivatives/labels/sub-370/micr/sub-370_sample-0006_TEM_seg-axonmyelin-manual.png: OK
+2026-12-20 12:55:01,389 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1549
+By severity:
+  ERROR: 200
+  HINT: 1215
+  INFO: 134
+By validator:
+  bids-validator-deno: 1414
+  dandi: 135
+By standard:
+  BIDS: 1414
+  DANDI-LAYOUT: 135
+2026-12-20 12:55:01,391 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.54.49Z-4020.log
+2026-12-20 12:55:02,137 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.55.02Z-9903.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
